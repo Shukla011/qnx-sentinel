@@ -1,0 +1,1 @@
+{"id":"service-crash","faultType":"crash","startAfterMs":600,"durationMs":320,"periodMs":100,"deadlineMs":50,"recoveryBudgetMs":500,"seed":42}

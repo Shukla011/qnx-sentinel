@@ -1,0 +1,1 @@
+{"id":"baseline","faultType":"baseline","startAfterMs":600,"durationMs":320,"periodMs":100,"deadlineMs":50,"recoveryBudgetMs":500,"seed":42}

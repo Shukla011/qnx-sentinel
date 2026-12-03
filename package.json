@@ -1,0 +1,27 @@
+{
+  "name": "qnx-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "vite build web --config web/vite.config.js --outDir ../dist",
+    "build:portable": "make -C agent portable",
+    "start": "node host/server.js",
+    "test": "npm run build:portable && node --test tests/*.test.js",
+    "evidence": "node host/evidence.js"
+  },
+  "dependencies": {
+    "express": "5.2.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "recharts": "3.4.1",
+    "socket.io": "4.8.4",
+    "socket.io-client": "4.8.4"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

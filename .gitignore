@@ -1,0 +1,7 @@
+node_modules/
+dist/
+agent/build/
+evidence/runs/
+media/
+.env
+.DS_Store
