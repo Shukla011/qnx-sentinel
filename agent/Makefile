@@ -10,7 +10,7 @@ portable: build/sentinel-portable
 
 build/sentinel-qnx: $(sources) $(headers)
 	mkdir -p build
-	$(QCC) -V$(QNX_VARIANT) $(CFLAGS) $(sources) -o $@
+	$(QCC) -V$(QNX_VARIANT) $(CFLAGS) $(sources) -lsocket -o $@
 
 build/sentinel-portable: $(sources) $(headers)
 	mkdir -p build
